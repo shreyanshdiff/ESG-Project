@@ -1,10 +1,3 @@
-
-
-
-          
-I'll create a comprehensive README.md file for your ESG Risk Analysis project based on the repository contents I can see. Here's the content:
-
-```markdown:c:\Users\Shreyansh Singh\Desktop\splunk_hackathon\README.md
 # ESG Risk Analysis Platform 🌍
 
 An interactive platform for analyzing Environmental, Social, and Governance (ESG) risk levels using machine learning and natural language processing.
